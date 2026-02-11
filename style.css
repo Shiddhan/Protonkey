@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0a0e27 0%, #16213e 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    padding-top: 40px;
+}
+
+.container {
+    text-align: center;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Appearing Text Animation */
+.appearing-text {
+    color: #00d4ff;
+    margin-bottom: 20px;
+    animation: slideInDown 0.8s ease-out;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.appearing-text:nth-of-type(2) {
+    animation: slideInDown 1s ease-out;
+    font-size: 18px;
+    color: #0099ff;
+    margin-bottom: 50px;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Boxes Container */
+.boxes-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: nowrap;
+    animation: fadeIn 1.2s ease-out;
+    margin-top: 40px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Box Styling */
+.box {
+    border: 2px solid #00d4ff;
+    border-radius: 15px;
+    padding: 50px 40px;
+    width: 320px;
+    height: 380px;
+    background: rgba(0, 212, 255, 0.05);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0, 212, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.box h3 {
+    color: #00d4ff;
+    margin-bottom: 20px;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.box p {
+    color: #a0a0a0;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Hover Effect - Slightly Bigger */
+.box:hover {
+    transform: scale(1.08);
+    border-color: #00ffff;
+    background: rgba(0, 212, 255, 0.15);
+    box-shadow: 0 12px 35px rgba(0, 212, 255, 0.3);
+}
+
+.box:hover h3 {
+    color: #00ffff;
+}
